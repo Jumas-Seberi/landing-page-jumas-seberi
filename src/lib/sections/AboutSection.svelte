@@ -26,7 +26,7 @@
     </p>
 
     <p class="section-content">
-      Fundado em 2012, o Jumas Seberi, estabelecido na Paróquia Nossa Senhora da
+      Fundado em 2013, o Jumas Seberi, estabelecido na Paróquia Nossa Senhora da
       Paz, tem uma longa e bem sucedida história de envolvimento com a
       comunidade e como ramo da Juventude Masculina no estado, e no país.
     </p>
